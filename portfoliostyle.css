@@ -1,0 +1,95 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(https://tse2.mm.bing.net/th/id/OIP.Zv4_udP1HBp4HUWjKrOZNQHaEK?pid=Api&P=0&h=180);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  /* background: #e4e0e0; */
+  color: #f7f5f5;
+}
+
+header {
+  background: darkblue;
+  color: #fbf8f8;
+  padding: 15px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a {
+  color: darkblue;
+  text-decoration: none;
+}
+
+
+section {
+
+   padding: 40px 20px;
+  text-align: center;
+}
+#home{
+    padding: 40px 20px;
+  text-align: left;
+
+}
+
+.about {
+  background: darkblue;
+ margin: 15px auto;
+  padding: 15px;
+  border-radius: 8px;
+ max-width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.education {
+  background: darkblue;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#skills ul {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.project {
+  background: darkblue;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+footer {
+  background: #f6f3f3;
+  color: darkblue;
+  text-align: center;
+  padding: 15px;
+}
